@@ -1,0 +1,44 @@
+[
+  {
+    "file": "stage-1a-1b-meshes.zip",
+    "entries": 44,
+    "bytes": 11312237,
+    "sha256": "d56a5bd0f1d695f24d93df8d8d57c6886e7b3829620078338d7ad8955a5ee5db"
+  },
+  {
+    "file": "stage-1b-step.zip",
+    "entries": 5,
+    "bytes": 15092956,
+    "sha256": "d9dda8ddf4bb4d9bb0f91b65bbac15c94eaaf6119eb9f17024b09f1ab57b3903"
+  },
+  {
+    "file": "stage-1c-step.zip",
+    "entries": 11,
+    "bytes": 15467717,
+    "sha256": "02cc007dd8ec74e6f93a3f94e16ac56c2d54c150267dd5e88143379353c62c87"
+  },
+  {
+    "file": "stage-1d-1e-step.zip",
+    "entries": 4,
+    "bytes": 16669445,
+    "sha256": "21e60825beedbde7baf492030a5626696e6fc0312e0f4d3c4010939b6a66560a"
+  },
+  {
+    "file": "stage-2a-2b-step.zip",
+    "entries": 4,
+    "bytes": 5390888,
+    "sha256": "1deea7eeb0d92150ebcd8d6d66256b9daf66cbe00a7aa20473b630c05d79a59c"
+  },
+  {
+    "file": "stage-2c-2d-step.zip",
+    "entries": 5,
+    "bytes": 1638718,
+    "sha256": "463e23ca7e875aa91302830f22c2d227a0cfb1bbad2236d0cc6ebfbd92e73388"
+  },
+  {
+    "file": "independent-transfer-step.zip",
+    "entries": 1,
+    "bytes": 2456791,
+    "sha256": "2d7d41327226ee76b545ead098d4bc1cefbc6f2920cceef65ccfe989354d3ad5"
+  }
+]

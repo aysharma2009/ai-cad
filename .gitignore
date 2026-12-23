@@ -1,0 +1,8 @@
+cad/components/.cache/
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+out/

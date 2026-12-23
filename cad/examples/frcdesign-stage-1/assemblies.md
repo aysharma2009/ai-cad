@@ -1,0 +1,30 @@
+# Assembly workflow for frames and hardware
+
+Use the Part Studio to define fabricated geometry and its shared interfaces. Use the Assembly to represent how parts are installed, how many instances exist, what moves, and which hardware is ordered. A simple practice model can express fixed placements as transforms. In Onshape use mates to make the references and degrees of freedom explicit. [Stage 1A assembly introduction](https://frcdesign.org/learning-course/stage1/1a/section3-exercise1/)
+
+## Choose a base and make the first connection
+
+1. Insert the applicable Part Studio or its specified parts. Ground one stable base instance so later mates can be diagnosed against a known reference. Use a Group mate for rigid parts whose relative poses already come from the same model. Use explicit mates for parts whose installed position must be stated or changed independently.
+2. Identify the local axis and the two faces that actually seat. For a rivet, choose the underside of the head as the seating reference and the plate entrance hole as the target. For a screw into a threaded body, make the orientation and usable depth consistent with its approach direction. When a mate connector sits behind a face, the course uses Shift to hold the inferred set of connectors while selecting it.
+3. Check the result by looking along the axis and in a side view. An axis match can leave the instance flipped, buried by a face offset, or seated on the wrong side. In a real motion assembly give only the intended motion to the shaft or joint. The frame and hardware remain rigid relative to their mounting faces.
+4. Name the seed and use it to replicate into matching holes. Pick the matching rule and surface explicitly. Count the resulting instances and review the destinations one by one. Nearby equal-size holes may be intended for a different fastener. [Rivet exercise](https://frcdesign.org/learning-course/stage1/1a/section3-exercise1/) · [Swerve assembly exercise](https://frcdesign.org/learning-course/stage1/1a/section3-exercise2/)
+
+## Work through the Stage 1A assembly sequence
+
+| Exercise | Build order | Check before moving on |
+| --- | --- | --- |
+| [S3 E1 · Rivets](https://frcdesign.org/learning-course/stage1/1a/section3-exercise1/) | Start with a gusset on a tube joint. Insert the rivet seed, fill its holes, then put a second copy on the opposing face and populate it. | Opposite head directions, coincident hole axes, and grip across the actual layers. |
+| [S3 E2 · Swerve](https://frcdesign.org/learning-course/stage1/1a/section3-exercise2/) | Add the other corner gussets and use a seed rivet to populate them. Insert a default MK4i for the tutorial and fasten one corner. Pattern it about the chassis center where all four interfaces share the same rotational symmetry. | Every instance rotates with the pattern. Verify travel and module orientation after changing the chassis. |
+| [S3 E3 · Gusset setup](https://frcdesign.org/learning-course/stage1/1a/section3-exercise3/) | At the cross-rail and outer-rail junction, make the gusset as a custom part. Reference the joint and locate holes in both members. | Installed face and clear paths to both tube hole rows. |
+| [S3 E4 · Full frame](https://frcdesign.org/learning-course/stage1/1a/section3-exercise4/) | Bring in the E3 frame and gusset. Group the frame, seat all four modules, fasten a module screw, and replicate against matching edges on the selected plane. | Verify the screw shank passes through the intended stack and into the insert or tapped plate. |
+| [S3 E5 · Finish frame](https://frcdesign.org/learning-course/stage1/1a/section3-exercise5/) | Insert the Part Studio work from S2 E3. Add the plates, gussets, module instances and hardware. Copy stable seed instances where the same part repeats. | Compare the modeled bill of materials with the joints. Confirm both sides, intended symmetry, order of installation, and tool access. |
+
+## Review the joint as built
+
+**Bolt length.** For the course’s full-frame exercise, the reference screw is a #10-32 × 2.5-inch socket head cap screw running into the swerve plate. Measure the real under-head stack. Include washers and spacers, set the engagement range from the supplier, then pick a purchasable length. Check the resulting engagement and remaining depth before selecting the next size. Through-bolts need nut engagement and clearance for the protruding end. A tapped joint needs clearance from the bottom of the hole and from hidden hardware. The MK4i has shipped with multiple frame mounting thread sizes. Check the specific variant rather than taking the course hardware as universal. [Course full frame](https://frcdesign.org/learning-course/stage1/1a/section3-exercise4/) · [SDS MK4i module page](https://www.swervedrivespecialties.com/collections/mk4i-module-kits/products/mk4i-swerve-module)
+
+**Rivet grip.** Add the thicknesses of all layers captured by one rivet. Confirm the selected rivet's grip range, drill size, and installed head diameter. Check the nose of the installation tool can reach the rivet and that the blind side has room for the formed tail. Where opposing faces both have rivets, check their blind-side ends share the cavity without conflict.
+
+**Replicated instances.** A copy that has the right part number can still have a reversed head or wrong yaw. Inspect one instance at each corner and confirm the same hole count, orientation, and mount contact. Recheck the replication after changing a seed component configuration. Confirm component nomenclature, inventory part number and finish where the BOM will be used for ordering.
+
+**Assembly motion.** For planning, ground the frame and identify every moving body, its intended axis, and its axial stop. Check the swept envelope of steering, rotation, or a driven linkage with supplier geometry in place. The local fixed-solid assembly demonstrates placement and population. It cannot establish bearing fit, pulley tooth engagement, swerve steering range, or a complete collision-free operational envelope.

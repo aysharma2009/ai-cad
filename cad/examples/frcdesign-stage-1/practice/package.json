@@ -1,0 +1,11 @@
+{
+  "name": "radicubs-frcdesign-stage-1-practice",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "practice": "node run.cjs"
+  },
+  "dependencies": {
+    "@jscad/modeling": "2.13.0"
+  }
+}

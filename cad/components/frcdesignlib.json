@@ -1,0 +1,437 @@
+{
+  "vex-60t-aluminum-spur-20dp": {
+    "name": "VEX 60T aluminum spur gear, 20 DP, 1/2 in hex bore",
+    "document_id": "8ca1bcd2ce433ef31ae559db",
+    "version_id": "3b6bb2afc54c21e3691d79c4",
+    "version_name": "V50",
+    "element_id": "5e0a5e8e991bf285cf21c91b",
+    "part_id": "JHD",
+    "configuration": {
+      "Configuration": "60t Aluminum"
+    },
+    "step_file": "vex-60t-aluminum-spur-20dp.step",
+    "sha256": "15a89025263763dfb0aaa96a300f93295fe011fdedd1cf289f2531fb82540e55"
+  },
+  "wcp-12t-falcon-pinion-20dp": {
+    "name": "WCP 12T steel pinion, 20 DP, Falcon spline bore",
+    "document_id": "8ca1bcd2ce433ef31ae559db",
+    "version_id": "3b6bb2afc54c21e3691d79c4",
+    "version_name": "V50",
+    "element_id": "4be4e8454cbc4a0e08434f35",
+    "part_id": "JHD",
+    "configuration": {
+      "Configuration": "12T Steel (20 DP)"
+    },
+    "step_file": "wcp-12t-falcon-pinion-20dp.step",
+    "sha256": "cad232d3ca988f566f722dd6f0e4c048b9cc2add7f03aad8939033dc350e7bde"
+  },
+  "falcon-500-long": {
+    "name": "Falcon 500 Brushless Motor (V1/2)",
+    "document_id": "1e490f667f2060acc06d66b0",
+    "version_id": "10c0d00e492c5231f90f1b24",
+    "version_name": "V193",
+    "element_id": "0791d0671d4ddb40541fca38",
+    "part_id": null,
+    "configuration": {
+      "Shaft Type": "Long",
+      "Cooling Port Open": false,
+      "Simplified Model": true,
+      "Falcon 500 Vendor Properties": "VEXpro",
+      "Shaft Vendor Properties": "VEXpro"
+    },
+    "step_file": "falcon-500-long.step",
+    "sha256": "45ea548916129d534cfd4ebe28bdb3284fe9240425a6e6c6ff9fab4cedafdc92",
+    "solid_count": 2
+  },
+  "rounded-hex-flanged-bearing": {
+    "name": "Flanged Radial Bearing (DEPRECATED)",
+    "document_id": "836cd26e60025118646fa104",
+    "version_id": "012dfd9839386d9ff4af51d2",
+    "version_name": "V128",
+    "element_id": "cfbd251bf34e4159e9b98da2",
+    "part_id": "JTD",
+    "configuration": {
+      "Vendor": "Generic",
+      "Dimensions": "1/2\" Rounded Hex ID x 1.125\" OD x 0.313\" WD"
+    },
+    "step_file": "rounded-hex-flanged-bearing.step",
+    "sha256": "51ef32959f52e9ad84b4f2b71b72498ffa5ba20134dee5e2b4b1f2c272a1567d"
+  },
+  "output-hex-spacer-125": {
+    "name": "1/2\" Hex Shaft Spacer (WCP)",
+    "document_id": "c4dcc85e670893bc8e75e785",
+    "version_id": "2073a074395a6cc522f964d8",
+    "version_name": "V62",
+    "element_id": "0383171bda5db2409b9b6f58",
+    "part_id": "JHD",
+    "configuration": {
+      "Length": "1/8\""
+    },
+    "step_file": "output-hex-spacer-125.step",
+    "sha256": "9c3557841031e8780cd9d2d2e9922e27bbb9c600b7ff727e6f69fc6b2cb86d74"
+  },
+  "falcon-spacer-0625": {
+    "name": "Motor Shaft Spacer - Falcon 500",
+    "document_id": "c4dcc85e670893bc8e75e785",
+    "version_id": "2073a074395a6cc522f964d8",
+    "version_name": "V62",
+    "element_id": "1943bc9bddfea949a45288e3",
+    "part_id": "JHD",
+    "configuration": {
+      "Type": "COTS",
+      "COTS Length": "1/16\""
+    },
+    "step_file": "falcon-spacer-0625.step",
+    "sha256": "d459766bc9c9cdbf4a0a3a9962709d1d55dd6a83e0b911867c134a6c60a5a6dd"
+  },
+  "falcon-spacer-125": {
+    "name": "Motor Shaft Spacer - Falcon 500",
+    "document_id": "c4dcc85e670893bc8e75e785",
+    "version_id": "2073a074395a6cc522f964d8",
+    "version_name": "V62",
+    "element_id": "1943bc9bddfea949a45288e3",
+    "part_id": "JHD",
+    "configuration": {
+      "Type": "COTS",
+      "COTS Length": "1/8\""
+    },
+    "step_file": "falcon-spacer-125.step",
+    "sha256": "8c4c8081f3f1b79d09224c91275f69bd2afd1f0f66e40cd174061ff0e2b02c5f"
+  },
+  "falcon-spacer-250": {
+    "name": "Motor Shaft Spacer - Falcon 500",
+    "document_id": "c4dcc85e670893bc8e75e785",
+    "version_id": "2073a074395a6cc522f964d8",
+    "version_name": "V62",
+    "element_id": "1943bc9bddfea949a45288e3",
+    "part_id": "JHD",
+    "configuration": {
+      "Type": "COTS",
+      "COTS Length": "1/4\""
+    },
+    "step_file": "falcon-spacer-250.step",
+    "sha256": "a40d17c99147e743b0c2be85755b69861133465e732d21eec1628b6504fe4c59"
+  },
+  "8-32-bhcs-375": {
+    "name": "#8-32 Bolt (MCM)",
+    "document_id": "77461d97ef7c9d816f0c7351",
+    "version_id": "9ce53707b26da327a5190f03",
+    "version_name": "Fasteners - v1.3.2",
+    "element_id": "7b4c4d474c835ebe87ae1330",
+    "part_id": "JYD",
+    "configuration": {
+      "List_TmRH7NJBvedWLl": "Button",
+      "List_5GpG8SQ4jcTSSF": "Black Oxide",
+      "List_rtxRa7CTeUKBGP": "3/8\"",
+      "List_ztF5Nwo3ZVISRf": "3/8\"",
+      "List_cpyTEA78YNEBYP": "3/8\""
+    },
+    "step_file": "8-32-bhcs-375.step",
+    "sha256": "bc063e57733d2416db22c08c2285f31653b80c95c7ff0aab2be724d93634001f"
+  },
+  "10-32-locknut": {
+    "name": "#10-32 Nut",
+    "document_id": "77461d97ef7c9d816f0c7351",
+    "version_id": "9ce53707b26da327a5190f03",
+    "version_name": "Fasteners - v1.3.2",
+    "element_id": "6b0101e942844c2027bd0c9b",
+    "part_id": "JHD",
+    "configuration": {
+      "Type": "Nylock"
+    },
+    "step_file": "10-32-locknut.step",
+    "sha256": "5741b30cf5567af080f562d1daa886a123e65c0afa3de2da9e032ed67282f12a"
+  },
+  "10-32-shaft-end-screw": {
+    "name": "Shaft End Screw (REV)",
+    "document_id": "77461d97ef7c9d816f0c7351",
+    "version_id": "9ce53707b26da327a5190f03",
+    "version_name": "Fasteners - v1.3.2",
+    "element_id": "cbc561e8cce45c3687c62cde",
+    "part_id": "JaD",
+    "configuration": {
+      "List input 1": "0.5\" L (V2, #10-32)"
+    },
+    "step_file": "10-32-shaft-end-screw.step",
+    "sha256": "48fbf88021a2aba1d61063f2fe1965c5351443dc9f800150d58b241874720cc5"
+  },
+  "10-32-bhcs-050": {
+    "name": "#10-32 x 1/2\" L BHCS (Steel, Black Oxide)",
+    "part_number": "91255A265",
+    "document_id": "77461d97ef7c9d816f0c7351",
+    "version_id": "9ce53707b26da327a5190f03",
+    "version_name": "Fasteners - v1.3.2",
+    "element_id": "6e6c74d5d39254a715417f0b",
+    "part_id": "JbD",
+    "configuration": {
+      "List_TmRH7NJBvedWLl": "Button",
+      "List_5GpG8SQ4jcTSSF": "Black Oxide",
+      "List_ztF5Nwo3ZVISRf": "1/2\""
+    },
+    "step_file": "10-32-bhcs-050.step",
+    "sha256": "0c407547fa6af5e06c024d8739b9705dbf36b5d6b9a3be8f7c17f2385e0a2f4f"
+  },
+  "10-32-bhcs-150": {
+    "name": "#10-32 x 1-1/2\" L BHCS (Steel, Black Oxide)",
+    "part_number": "91255A275",
+    "document_id": "77461d97ef7c9d816f0c7351",
+    "version_id": "9ce53707b26da327a5190f03",
+    "version_name": "Fasteners - v1.3.2",
+    "element_id": "6e6c74d5d39254a715417f0b",
+    "part_id": "JbD",
+    "configuration": {
+      "List_TmRH7NJBvedWLl": "Button",
+      "List_5GpG8SQ4jcTSSF": "Black Oxide",
+      "List_ztF5Nwo3ZVISRf": "1-1/2\""
+    },
+    "step_file": "10-32-bhcs-150.step",
+    "sha256": "2b69b6e6d051c92d7da107be6c3ea03c26ae0f35e0a1e50460155de3876cf9eb"
+  },
+  "wcp-50t-pocketed-20dp": {
+    "name": "WCP 50T pocketed aluminum spur gear, 20 DP, 1/2 in hex bore",
+    "document_id": "8ca1bcd2ce433ef31ae559db",
+    "version_id": "3b6bb2afc54c21e3691d79c4",
+    "version_name": "V50",
+    "element_id": "77cc8576a7ce824614e92f59",
+    "part_id": "JID",
+    "configuration": {
+      "Configuration": "50t Pocketed Aluminum"
+    },
+    "step_file": "wcp-50t-pocketed-20dp.step",
+    "sha256": "4a6d75ee21afd529722b80e75fb01bccacb285e465fc0330746de36f23db9547"
+  },
+  "wcp-20t-steel-20dp": {
+    "name": "WCP 20T steel spur gear, 20 DP, 1/2 in hex bore",
+    "document_id": "8ca1bcd2ce433ef31ae559db",
+    "version_id": "3b6bb2afc54c21e3691d79c4",
+    "version_name": "V50",
+    "element_id": "77cc8576a7ce824614e92f59",
+    "part_id": "JID",
+    "configuration": {
+      "Configuration": "20t Steel"
+    },
+    "step_file": "wcp-20t-steel-20dp.step",
+    "sha256": "fd0e17299fcb3c2b477b782767d4a4ed8760a026700e59281c9fc51606efb7bb"
+  },
+  "output-hex-spacer-0625": {
+    "name": "WCP 1/2 in hex shaft spacer, 1/16 in long",
+    "document_id": "c4dcc85e670893bc8e75e785",
+    "version_id": "2073a074395a6cc522f964d8",
+    "version_name": "V62",
+    "element_id": "0383171bda5db2409b9b6f58",
+    "part_id": "JHD",
+    "configuration": {
+      "Length": "1/16\""
+    },
+    "step_file": "output-hex-spacer-0625.step",
+    "sha256": "d1243f15498c64d02885b719fede728a4d30b69d7264e70c32997f8f842cb0a1"
+  },
+  "output-hex-spacer-500": {
+    "name": "WCP 1/2 in hex shaft spacer, 1/2 in long",
+    "document_id": "c4dcc85e670893bc8e75e785",
+    "version_id": "2073a074395a6cc522f964d8",
+    "version_name": "V62",
+    "element_id": "0383171bda5db2409b9b6f58",
+    "part_id": "JHD",
+    "configuration": {
+      "Length": "1/2\""
+    },
+    "step_file": "output-hex-spacer-500.step",
+    "sha256": "30ace00c186c8dbcd0228a1d5d2e37d5a09c072387de54b3ec51ae29721ddb1f"
+  },
+  "10-32-shcs-200": {
+    "name": "McMaster #10-32 x 2 in full thread alloy steel SHCS, black oxide",
+    "document_id": "77461d97ef7c9d816f0c7351",
+    "version_id": "9ce53707b26da327a5190f03",
+    "version_name": "Fasteners - v1.3.2",
+    "element_id": "6e6c74d5d39254a715417f0b",
+    "part_id": "JXD",
+    "configuration": {
+      "List_TmRH7NJBvedWLl": "Socket",
+      "List_5GpG8SQ4jcTSSF": "Black Oxide",
+      "List_rtxRa7CTeUKBGP": "2\" Full Thread"
+    },
+    "step_file": "10-32-shcs-200.step",
+    "sha256": "4eefb0cee03978d7f0861a8fbdfb30a0e9d78b1c428cdaeff467d1b5e38e5228"
+  },
+  "falcon-12t-htd5-9": {
+    "name": "12t x 9mm (HTD 5mm) (WCP)",
+    "document_id": "7348c911d6b36d3b222c1dfe",
+    "element_id": "3fbf8e485e773b8bfa867e15",
+    "version_id": "5db200ca6057ca8ec4e643fd",
+    "version_name": "V52",
+    "part_id": "JHD",
+    "configuration": {
+      "List_Wu9Tk6ElZc2oKP": "12t x 9mm (HTD 5mm) (WCP)"
+    },
+    "step_file": "falcon-12t-htd5-9.step",
+    "sha256": "858f336e05c8b83116ddd3e2d6ba56143635d2f99c945f544571ab4df4ef0c2c"
+  },
+  "hex-36t-htd5-9": {
+    "name": "36t x 9mm",
+    "document_id": "7348c911d6b36d3b222c1dfe",
+    "element_id": "b568cf62768f549c2f067e7c",
+    "version_id": "5db200ca6057ca8ec4e643fd",
+    "version_name": "V52",
+    "part_id": "JHD",
+    "configuration": {
+      "List_b49DPDa7oomn2X": "36t x 9mm"
+    },
+    "step_file": "hex-36t-htd5-9.step",
+    "sha256": "68c8362949b9d73ab46568e2a586f74cdd9a948479058e399de801ebfbd42ecb"
+  },
+  "wcp-60t-pocketed-20dp": {
+    "name": "60t Pocketed Aluminum",
+    "document_id": "8ca1bcd2ce433ef31ae559db",
+    "element_id": "77cc8576a7ce824614e92f59",
+    "version_id": "3b6bb2afc54c21e3691d79c4",
+    "version_name": "V50",
+    "part_id": "JID",
+    "configuration": {
+      "List_wpSQZw5n6q1AZY": "60t Pocketed Aluminum"
+    },
+    "step_file": "wcp-60t-pocketed-20dp.step",
+    "sha256": "aa5a7de2913a6bf785ead524b26eb71eb57d299e8dfe7f2ce89baa6838ba0c31"
+  },
+  "wcp-2in-flex-30a": {
+    "name": "wcp-2in-flex-30a",
+    "document_id": "8293a9c30ec90f3f3078fde2",
+    "element_id": "d85e7403dcf51ac9cf256e3b",
+    "version_id": "f080f573743e308adfbe756d",
+    "version_name": "V175",
+    "part_id": "JHD",
+    "configuration": {
+      "List_SHSRQQdaARdu1L": "2\"",
+      "List_g7mD2uGdQm3B5k": "30A"
+    },
+    "step_file": "wcp-2in-flex-30a.step",
+    "sha256": "890cce60acdcdd4913fc70f1cd18ede4cf00b40aa9b830b888a1c5a5e3d3529a"
+  },
+  "hex-30t-htd5-9": {
+    "name": "hex-30t-htd5-9",
+    "document_id": "7348c911d6b36d3b222c1dfe",
+    "element_id": "b568cf62768f549c2f067e7c",
+    "version_id": "5db200ca6057ca8ec4e643fd",
+    "version_name": "V52",
+    "part_id": "JHD",
+    "configuration": {
+      "List_b49DPDa7oomn2X": "30t x 9mm"
+    },
+    "step_file": "hex-30t-htd5-9.step",
+    "sha256": "ca05262692c06aec23704e9b3970e896e31734cf1ba197f0287b839e02b76e8a"
+  },
+  "wcp-30t-aluminum-20dp": {
+    "name": "wcp-30t-aluminum-20dp",
+    "document_id": "8ca1bcd2ce433ef31ae559db",
+    "element_id": "77cc8576a7ce824614e92f59",
+    "version_id": "3b6bb2afc54c21e3691d79c4",
+    "version_name": "V50",
+    "part_id": "JID",
+    "configuration": {
+      "List_wpSQZw5n6q1AZY": "30t Aluminum"
+    },
+    "step_file": "wcp-30t-aluminum-20dp.step",
+    "sha256": "56281eb57e8759a780fc24711bd6fd9a763f41dc98d06d30a65676d3d48b6844"
+  },
+  "am-4in-stealth-35a": {
+    "name": "am-4in-stealth-35a",
+    "document_id": "8293a9c30ec90f3f3078fde2",
+    "element_id": "5a9c24c9a669bcd4df0a8793",
+    "version_id": "f080f573743e308adfbe756d",
+    "version_name": "V175",
+    "part_id": "JHD",
+    "configuration": {
+      "List_5Y8YyAtPkR6bQQ": "35A",
+      "List_AGL2SrjCuc6Ioy": "1/2\" Hex",
+      "List_SlShFTSOYVCOyp": "4\""
+    },
+    "step_file": "am-4in-stealth-35a.step",
+    "sha256": "e7cd74c1f2bdb97f90a63f0c760b3f64bb62523e612fa14af9da907374706505"
+  },
+  "am-2in-stealth-35a": {
+    "name": "am-2in-stealth-35a",
+    "document_id": "8293a9c30ec90f3f3078fde2",
+    "element_id": "5a9c24c9a669bcd4df0a8793",
+    "version_id": "f080f573743e308adfbe756d",
+    "version_name": "V175",
+    "part_id": "JHD",
+    "configuration": {
+      "List_5Y8YyAtPkR6bQQ": "35A",
+      "List_AGL2SrjCuc6Ioy": "1/2\" Hex",
+      "List_SlShFTSOYVCOyp": "2\""
+    },
+    "step_file": "am-2in-stealth-35a.step",
+    "sha256": "8a748b9b5865bdcc61801c804ee0c95406405b8e0bf24c814fb929f86a254a59"
+  },
+  "rev-ion-6in-omni": {
+    "name": "rev-ion-6in-omni",
+    "document_id": "8293a9c30ec90f3f3078fde2",
+    "element_id": "44f484e3bab14da94c87894a",
+    "version_id": "f080f573743e308adfbe756d",
+    "version_name": "V175",
+    "part_id": "JHD",
+    "configuration": {
+      "List_w7K2gIDWf8hT0j": "6\"",
+      "Simplified": true
+    },
+    "step_file": "rev-ion-6in-omni.step",
+    "sha256": "15c4b2e0c81c30887595f7897c785fd02a136fc3161ee73f5835ce7ce765d6e2"
+  },
+  "sds-mk4i-external": {
+    "name": "SDS MK4i Falcon 10-32 external fit model (supplier subset)",
+    "source_url": "https://www.swervedrivespecialties.com/collections/mk4i-module-kits/products/mk4i-swerve-module",
+    "source_file": "sds-mk4i-vendor.step",
+    "source_sha256": "2114c21f489dd44bb92588a60e85a868cce9080c8c8655f9350822907a4357c1",
+    "step_file": "sds-mk4i-external.step",
+    "sha256": "d9fb242b9051350b215773d143a7d8c635c46b358362f3c0d833a46851ebc568",
+    "solid_count": 8
+  },
+  "frc-robot-battery": {
+    "name": "frc-robot-battery",
+    "document_id": "913294293c53429a987b0e72",
+    "element_id": "d4fb95979d4ad65e959318a5",
+    "version_id": "1935affef663e243a4b4ba57",
+    "version_name": "V142",
+    "part_id": "JHD",
+    "configuration": {},
+    "step_file": "frc-robot-battery.step",
+    "sha256": "25cbfa33700d5ae1bf7c09a91def5f7b33fb5c533bb4800a759abc05ac40903a"
+  },
+  "rev-pdh": {
+    "name": "rev-pdh",
+    "document_id": "913294293c53429a987b0e72",
+    "element_id": "0ef93e9d0e823b55448015a0",
+    "version_id": "1935affef663e243a4b4ba57",
+    "version_name": "V142",
+    "part_id": null,
+    "configuration": {
+      "Breakers": true,
+      "Simplified Model": true
+    },
+    "step_file": "rev-pdh.step",
+    "sha256": "c75d7682046da83d9d4161e17bf8af8e4b242811d68a6ba853e6c0b87c86543f",
+    "solid_count": 21
+  },
+  "frc-120a-breaker": {
+    "name": "frc-120a-breaker",
+    "document_id": "913294293c53429a987b0e72",
+    "element_id": "36a27db0718a30acff00a6b0",
+    "version_id": "1935affef663e243a4b4ba57",
+    "version_name": "V142",
+    "part_id": "JRD",
+    "configuration": {},
+    "step_file": "frc-120a-breaker.step",
+    "sha256": "05f90ad2a3544b35a2cf87625a2b26ad7c988114b88f0769346651ad724f9be9"
+  },
+  "frc-rsl": {
+    "name": "frc-rsl",
+    "document_id": "913294293c53429a987b0e72",
+    "element_id": "cdd030fb5b249212646d02b7",
+    "version_id": "1935affef663e243a4b4ba57",
+    "version_name": "V142",
+    "part_id": "JHD",
+    "configuration": {},
+    "step_file": "frc-rsl.step",
+    "sha256": "f0b0998041a4bdf8326ac8b54ed0408522f9a49f8d70e166cf2b39b3a46b16c9"
+  }
+}

@@ -1,0 +1,28 @@
+# Power trains
+
+## Size from the output
+
+- Translate what the mechanism must do into output speed and torque at the same operating point. A roller of effective radius r moving at surface speed v has angular speed v/r. A tangential load F needs torque F × r at that roller. A larger roller turns more slowly for the same surface speed and needs more torque for the same contact force. Ideal contact power stays F × v.
+- For a reduction R = input speed / output speed, required motor speed is R × output speed and aggregate motor torque is output torque / (R × efficiency). Compare that simultaneous point to the actual motor curve and controller limits. Inspect typical operation, startup, acceleration, reversal, and repeated recoveries. Peak possible torque, sustained torque, and heat are different checks. When selecting multiple motors on the same input stage, the ratio still comes from tooth counts. Verify current, load sharing, and what the mechanism does if one motor stops driving. [Course torque and speed](https://frcdesign.org/learning-course/stage1/1b/torque-speed/)
+- Multiply the driven-to-driver tooth ratio of each stage. Draw one arrow per shaft as viewed from the same side. An external gear mesh reverses rotation. An open belt or ordinary two-sprocket chain preserves it. Gears fixed to a common shaft share angular velocity. A simple idler gear changes direction relationships and layout while its tooth count cancels out of the overall ratio.
+
+## Choose the drive by the constraints it introduces
+
+| Drive | Useful when | Resolve early |
+| --- | --- | --- |
+| Spur gears | Axes are close and need a compact, positive drive | Matching pitch and pressure angle, center distance, axial face overlap, tooth force, shaft and plate deflection |
+| Timing belt | Torque must cross a gap quietly, often through a light mechanism | Matched tooth profile, stocked loop size, pulley flanges and alignment, tooth wrap, installation and tension, bearing reaction |
+| Chain | A roller-chain route fits an available pitch and sprocket set | Stock link increments, sprocket alignment, wrap, tension adjustment and containment, supplier load and speed limits |
+| Direct or coaxial drive | The output and gearbox can share an axis | Output bearing load ratings, coupling engagement, gearbox mounting reaction, axial access |
+
+For matching standard unshifted external spur gears the center distance is (N₁ + N₂)/(2 × diametral pitch), or module × (N₁ + N₂)/2 in metric. Verify center specs for nonstandard parts and use actual tooth tips, hubs and fastener heads for collision envelopes. Under ideal spur gearing, transmitted tangential force is torque divided by pitch radius, and the radial separating component is tangential force × tan(pressure angle). Follow those loads into each bearing and its mounting plate. An overhung gear or taut belt can bend a shaft enough to affect alignment even when a torque-only calculation looks acceptable. [Course gear basics](https://frcdesign.org/learning-course/stage1/1b/gears/) · [Course chain and sprocket basics](https://frcdesign.org/learning-course/stage1/1b/chain/)
+
+For a simple open timing belt with equal pulleys of N teeth, pitch p, and a belt of B teeth, nominal pitch geometry gives center distance C = (B − N)p/2. A one-tooth belt-length change moves the centers by p/2. For unequal pulleys or added idlers, solve the actual pitch-line tangencies and wraps or use the supplier calculator. Count engaged teeth on the smallest pulley and check their load against supplier guidance. Simulate how the closed loop gets onto both flanges and how the tensioner can be reached and locked. Belt length, wrap, and static tension affect distinct aspects of the design. [Course belt and pulley basics](https://frcdesign.org/learning-course/stage1/1b/belts/)
+
+## Prove the axial stack separately
+
+1. Section along each shaft and identify the real bearing seats, shaft shoulders, spacers, hubs, driven faces, retainers, and free axial movement. Mark which face bears on an inner race and which locates the outer race. Review the catalog fit for the bearing and which race sees the rotating load.
+2. Establish the axial position of each transmitting face, then choose widths and retention from available hardware. Measure overlap and both limits of drift. Check hub and flange intrusion independently of tooth overlap. On a hex shaft or spline, clock all rigidly joined parts together and test subsequent gear mesh without changing their relative orientation.
+3. Compute minimum clearance with the smallest space and largest stack, and maximum clearance with the largest space and smallest stack. Include real sheet, spacer, part, and seating-face variation. Choose an explicit maximum end play or minimum engagement for that assembly. Check tool approach and full retainer seating.
+
+**The library parts changed the solution.** The 12T-to-60T gearbox retained a 1.800-inch gear center with 20 DP gears, but the selected gear was about 0.498 inch thick. In a 0.750-inch gap with two 0.125-inch spacers that leaves about 0.002 inch nominal end play. The original 0.375-inch planning thickness would have predicted 0.125 inch. The compound gearbox needed real spacer widths and gear-plane placement to recover overlap and control drift. In the gear-and-belt build a pulley hub moved the feasible axial plane. A separate edit from 60 to 65 belt teeth moved the shaft center distance on that plane. Each result is a nominal layout check. [Library gearbox](../examples/frcdesign-stage-1/frcdesignlib-components.md) · [Compound gearbox](../examples/frcdesign-stage-1/two-stage-library-gearbox.md) · [Gear-and-belt gearbox](../examples/frcdesign-stage-1/gearbox-builds.md)
