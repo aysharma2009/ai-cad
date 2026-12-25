@@ -1,0 +1,529 @@
+{
+  "battery": {
+    "name": "Robot Battery",
+    "element": "d4fb95979d4ad65e959318a5",
+    "file": "frc-robot-battery.step",
+    "bounds": [
+      -90.17,
+      -76.2,
+      -83.566,
+      90.17,
+      0,
+      83.566
+    ],
+    "bore": null,
+    "centers": [],
+    "sha256": "25CBFA33700D5AE1BF7C09A91DEF5F7B33FB5C533BB4800A759ABC05AC40903A"
+  },
+  "rio": {
+    "name": "roboRIO",
+    "element": "9ab551bdb91ea59eeb4479be",
+    "file": "roboRIO.step",
+    "bounds": [
+      -73.076,
+      -71.59,
+      0,
+      73.076,
+      71.59,
+      34.709
+    ],
+    "bore": 2.261,
+    "centers": [
+      [
+        -50.8,
+        -63.5
+      ],
+      [
+        -50.8,
+        63.5
+      ],
+      [
+        50.8,
+        -63.5
+      ],
+      [
+        50.8,
+        63.5
+      ]
+    ],
+    "sha256": "1240A2E2ACD6EA8FFE790DF732B35705FB11B06FF942AD23081A4B5B19D821D3"
+  },
+  "pdh": {
+    "name": "Power Distribution Hub (PDH)",
+    "element": "0ef93e9d0e823b55448015a0",
+    "file": "rev-pdh.step",
+    "bounds": [
+      -114.26,
+      -57.123,
+      0,
+      112.713,
+      57.123,
+      39.713
+    ],
+    "bore": 5,
+    "centers": [
+      [
+        -107.95,
+        -50.8
+      ],
+      [
+        -107.95,
+        50.8
+      ],
+      [
+        107.95,
+        -50.8
+      ],
+      [
+        107.95,
+        50.8
+      ]
+    ],
+    "sha256": "C75D7682046DA83D9D4161E17BF8AF8E4B242811D68A6BA853E6C0B87C86543F"
+  },
+  "servo": {
+    "name": "Servo Hub",
+    "element": "cd76b5baf5426f0cfda19e51",
+    "file": "Servo_Hub.step",
+    "bounds": [
+      -42.863,
+      -23.813,
+      0,
+      45.074,
+      23.813,
+      18.243
+    ],
+    "bore": 5,
+    "centers": [
+      [
+        -38.1,
+        -19.05
+      ],
+      [
+        -38.1,
+        19.05
+      ],
+      [
+        38.1,
+        -19.05
+      ],
+      [
+        38.1,
+        19.05
+      ]
+    ],
+    "sha256": "4AF753D1C7DE2954ADD7EBB86826BD75649512A5C35F6BCEE383D58F6353A81B"
+  },
+  "pdp": {
+    "name": "Power Distribution Panel (PDP)",
+    "element": "5dbd8474f77dc06f72dba5af",
+    "file": "Power_Distribution_Panel__PDP_.step",
+    "bounds": [
+      -96.338,
+      -60.413,
+      0,
+      96.338,
+      60.413,
+      41.986
+    ],
+    "bore": 5.334,
+    "centers": [
+      [
+        -91.135,
+        -52.197
+      ],
+      [
+        -91.135,
+        52.197
+      ],
+      [
+        91.135,
+        -52.197
+      ],
+      [
+        91.135,
+        52.197
+      ]
+    ],
+    "sha256": "CC491C7F38767F8E2E99B63B23015607BDF2AF77C40F4E79B968DEB55A28A40D"
+  },
+  "breaker": {
+    "name": "120A Main Breaker",
+    "element": "36a27db0718a30acff00a6b0",
+    "file": "frc-120a-breaker.step",
+    "bounds": [
+      -36.703,
+      -24.13,
+      0,
+      36.703,
+      24.13,
+      44.196
+    ],
+    "bore": 6.604,
+    "centers": [
+      [
+        -28.321,
+        -13.335
+      ],
+      [
+        28.321,
+        13.335
+      ]
+    ],
+    "sha256": "05F90AD2A3544B35A2CF87625A2B26AD7C988114B88F0769346651AD724F9BE9"
+  },
+  "vrm": {
+    "name": "Voltage Regulator Module (VRM)",
+    "element": "ab746dd8c392db23b46cbabe",
+    "file": "Voltage_Regulator_Module__VRM_.step",
+    "bounds": [
+      -25.781,
+      -28.194,
+      0,
+      25.781,
+      28.194,
+      19.925
+    ],
+    "bore": 3.81,
+    "centers": [
+      [
+        -21.463,
+        -23.876
+      ],
+      [
+        -21.463,
+        23.876
+      ],
+      [
+        21.463,
+        -23.876
+      ],
+      [
+        21.463,
+        23.876
+      ]
+    ],
+    "sha256": "201FD207C2962CD79A8CBD88FA3FE44311812EB747C0A6356B137133E40C0634"
+  },
+  "ph": {
+    "name": "Pneumatic Hub (PH)",
+    "element": "1cd6fa24a880bf3e28de3c6e",
+    "file": "Pneumatic_Hub__PH_.step",
+    "bounds": [
+      -55.563,
+      -23.813,
+      0,
+      55.563,
+      23.813,
+      18.634
+    ],
+    "bore": 5,
+    "centers": [
+      [
+        -50.8,
+        -19.05
+      ],
+      [
+        -50.8,
+        19.05
+      ],
+      [
+        50.8,
+        -19.05
+      ],
+      [
+        50.8,
+        19.05
+      ]
+    ],
+    "sha256": "D2A8C41347FD3D7B9E10518A89A65779D72E8165AD549CB3F47FD28CCCC1B5BA"
+  },
+  "pcm": {
+    "name": "Pneumatic Control Module (PCM)",
+    "element": "3eba7178e2b64fc99f8ca509",
+    "file": "Pneumatic_Control_Module__PCM_.step",
+    "bounds": [
+      -34.544,
+      -28.448,
+      -4.445,
+      34.544,
+      28.448,
+      15.2
+    ],
+    "bore": 3.677,
+    "centers": [
+      [
+        -30.518,
+        -24.422
+      ],
+      [
+        -30.518,
+        24.422
+      ],
+      [
+        30.518,
+        -24.422
+      ],
+      [
+        30.518,
+        24.422
+      ]
+    ],
+    "sha256": "F1D9BB4E9E3AA23E454D33673CF9AAC20AEE93B86F6E024152084DA729F108BB"
+  },
+  "rpm": {
+    "name": "Radio Power Module (RPM)",
+    "element": "738c68c3e357f7bcca4ee76f",
+    "file": "Radio_Power_Module__RPM_.step",
+    "bounds": [
+      -42.863,
+      -15.875,
+      0,
+      42.862,
+      15.875,
+      22.225
+    ],
+    "bore": 5,
+    "centers": [
+      [
+        -38.1,
+        11.113
+      ],
+      [
+        38.1,
+        11.113
+      ]
+    ],
+    "sha256": "7C257C1C058F938EE53B69F2F657741A0458B0DA1F26E671D9388F8F00E0130C"
+  },
+  "canivore": {
+    "name": "CANivore",
+    "element": "08a4635ea91cab75a731c3b8",
+    "file": "CANivore.step",
+    "bounds": [
+      -27.559,
+      -19.685,
+      0,
+      29.713,
+      19.685,
+      19.05
+    ],
+    "bore": 3.264,
+    "centers": [
+      [
+        -20.32,
+        11.43
+      ],
+      [
+        20.32,
+        -11.43
+      ]
+    ],
+    "sha256": "3FB985C5BE97A73E90E9CB96B9FBBE0AC4D4CC03C78922BE0659B80586E39B5B"
+  },
+  "rsl": {
+    "name": "Robot Signal Light (RSL)",
+    "element": "cdd030fb5b249212646d02b7",
+    "file": "frc-rsl.step",
+    "bounds": [
+      -22.473,
+      -22.473,
+      -35.56,
+      22.473,
+      22.473,
+      41.201
+    ],
+    "bore": null,
+    "centers": [],
+    "sha256": "F0B0998041A4BDF8326AC8B54ED0408522F9A49F8D70E166CF2B39B3A46B16C9"
+  },
+  "connector": {
+    "name": "Battery Connector",
+    "element": "4826f2620dbc3df453b98aff",
+    "file": "Battery_Connector.step",
+    "bounds": [
+      -17.463,
+      -22.622,
+      0,
+      17.463,
+      25.4,
+      15.875
+    ],
+    "bore": 3.658,
+    "centers": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        19.05
+      ]
+    ],
+    "sha256": "4F6CE358A1539AD4271BE4489E27EA666D8BB33B31D3EB081FAC0300FC626D5E"
+  },
+  "radio": {
+    "name": "Robot Radio (VH-109) (2025+)",
+    "element": "5afcc0ad45a27fa157b0e1c7",
+    "file": "Robot_Radio__VH-109___2025__.step",
+    "bounds": [
+      -57.481,
+      -26.981,
+      0,
+      59.7,
+      26.981,
+      30
+    ],
+    "bore": null,
+    "centers": [],
+    "sha256": "C40927FFEC2E335E30E602E17602A2C86B3A45E82242FFDE7A1B3C2255847E00"
+  },
+  "max": {
+    "name": "SPARK MAX Brushless Motor Controller",
+    "element": "83e33bed86955620408c185f",
+    "file": "SPARK_MAX_Brushless_Motor_Controller.step",
+    "bounds": [
+      -34.625,
+      -17.25,
+      0,
+      34.639,
+      17.25,
+      24.95
+    ],
+    "bore": null,
+    "centers": [],
+    "sha256": "907CEDE3AE45A93145EDBCCEB8A466948B68980B038D6BD21571964C3DBB1B3D"
+  },
+  "candle": {
+    "name": "CANdle LED Driver",
+    "element": "a79f896ca7289288acfce22d",
+    "file": "CANdle_LED_Driver.step",
+    "bounds": [
+      -38.1,
+      -12.7,
+      -10.795,
+      38.1,
+      12.7,
+      11.811
+    ],
+    "bore": 4.877,
+    "centers": [
+      [
+        -31.75,
+        0
+      ],
+      [
+        31.75,
+        0
+      ]
+    ],
+    "sha256": "621702D4B0B411E83BE442E6A980CB71DD06B6E2BA8701971808FD755C8F8808"
+  },
+  "pdp2": {
+    "name": "PDP 2.0",
+    "element": "564727006a40ef065b5f268d",
+    "file": "PDP_2_0.step",
+    "bounds": [
+      -118.01,
+      -53.34,
+      0,
+      117.475,
+      53.34,
+      36.576
+    ],
+    "bore": 4.978,
+    "centers": [
+      [
+        -111.125,
+        -45.974
+      ],
+      [
+        -111.125,
+        45.974
+      ],
+      [
+        111.125,
+        -45.974
+      ],
+      [
+        111.125,
+        45.974
+      ]
+    ],
+    "sha256": "24DFF821C8A91CBB68A89BFAF6E8659ED0ED6BEDE79F33130F2602A9483593CF"
+  },
+  "flex": {
+    "name": "SPARK Flex Brushless Motor Controller",
+    "element": "2e576d7d7bcf2fc5f408e0d1",
+    "file": "SPARK_Flex_Brushless_Motor_Controller.step",
+    "bounds": [
+      -30,
+      -25.303,
+      0,
+      35.2,
+      25.4,
+      28.2
+    ],
+    "bore": 4.039,
+    "centers": [
+      [
+        -25.4,
+        0
+      ],
+      [
+        -17.961,
+        -17.961
+      ],
+      [
+        -17.961,
+        17.961
+      ],
+      [
+        17.961,
+        -17.961
+      ],
+      [
+        17.961,
+        17.961
+      ],
+      [
+        25.4,
+        0
+      ]
+    ],
+    "sha256": "019B65F5CFFB0CFBBF9D3EC9FDEF6F3C04704E03AF1D4D2778867466FF5FDE77"
+  },
+  "systemcore": {
+    "name": "SystemCore",
+    "element": "a0e28e4531551bc2e36f5d72",
+    "file": "SystemCore.step",
+    "bounds": [
+      -67.75,
+      -35.75,
+      0,
+      67.75,
+      35.75,
+      28.624
+    ],
+    "bore": 4.496,
+    "centers": [
+      [
+        -64,
+        -32
+      ],
+      [
+        -64,
+        32
+      ],
+      [
+        64,
+        -32
+      ],
+      [
+        64,
+        32
+      ]
+    ],
+    "sha256": "574F43EA343DD8B5C506F224E9E4C1689120A1A21D6641F8D4ED84FAF622EA61"
+  }
+}

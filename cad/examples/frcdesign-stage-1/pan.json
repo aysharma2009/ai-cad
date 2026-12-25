@@ -1,0 +1,26 @@
+{
+  "frame": {
+    "width": 26, "length": 26, "corner_reserve": 4.775,
+    "custom_outline": null, "rail_width": 1, "cross_tube_width": 2,
+    "rail_pattern": {"end_reserve": 4.625, "first": 0.25, "grid": 0.5,
+                     "every": 6, "end_clearance": 1.0},
+    "cross_tube_y": 0,
+    "cross_pattern": {"pitch": 4, "end_clearance": 2, "offset": 0},
+    "additional_holes": []
+  },
+  "thickness": 0.125, "cutter_diameter": 0.25, "radius": 0.1875,
+  "rib": 0.2, "pitch": 2.5, "border": 0.55, "hole_margin": 0.30,
+  "clearance": 0.15, "min_web": 0.12, "min_core_area": 0.08,
+  "frame_drill": 0.196,
+  "battery": {"center": [2.45,5.5], "seat": [9.1,8.3],
+              "post_spacing": [7.9,7.1], "post_drill": 0.196,
+              "slot": [2.1,0.32]},
+  "equipment": [
+    ["pdh",-4.6,-4.6,0,5],
+    ["rio",3.1,-5.2,0,3.2],
+    ["breaker",7.95,-4.6,0,6.6],
+    ["radio",-5,5,0,null]
+  ],
+  "robot_keepouts": [], "solid_zones": []
+}
+
