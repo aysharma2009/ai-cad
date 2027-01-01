@@ -14,9 +14,9 @@ For a mechanism starting from a blank page, open the [mechanism design practices
 4. Model the part and check the requirements that apply, such as fit and motion in the assembly, tool or fastener access, and fabrication constraints. Record any checks that still need the original assembly, a supplier model, or a physical prototype.
 5. Deliver the requested CAD or design guidance. Include the design inputs, meaningful assumptions, and relevant library examples so the next designer can follow the choices.
 
-## Team practices
+## Reconstructing an existing robot
 
-Add team practices here as the user provides guidance and examples establish where each practice applies. Include a source entry for each practice so future designs can check the original context.
+Use the [robot reconstruction example](examples/robot-reconstruction.md) when working from photos, drawings or technical binders. Identify the team, season and revision. Separate measured dimensions from estimates and keep proposed improvements separate from the reference model. Use the [CadQuery build workflow](cadquery-build.md) for catalog selection and export checks.
 
 ## Practices from the Stage 1A and 1B builds
 

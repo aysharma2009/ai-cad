@@ -10,6 +10,7 @@ Examples are indexed here as they are captured. Each entry should make it possib
 
 | Example | Part or process | Reusable practice | Evidence |
 | --- | --- | --- | --- |
+| [Robot reconstruction](examples/robot-reconstruction.md) | Elevators, shooters, intakes and drivebases | Track source revisions, isolate inferred dimensions and test against withheld evidence | Community reports and proposed checks. No verified robot dimensions. |
 | [FRCDesign.org Stage 1A and 1B](examples/frcdesign-stage-1/README.md) | Course practice and reference map | Translate the exercises to any CAD workflow and record assumptions with the source | Linked course lessons, reproducible local models and [execution record](examples/frcdesign-stage-1/practice-record.md) |
 | [Part Studio fundamentals](examples/frcdesign-stage-1/part-studios.md) | Tube, sketch, drive frame, superstructure | Use stable planes, separate stock bodies, mirror about meaningful datums, and rebuild after a layout edit | 1A Section 1 exercise builds and targeted overlap/spacing checks |
 | [Plates and gussets](examples/frcdesign-stage-1/plates.md) | Bearing plate, framing gusset, polycarbonate side plate, motor mount | Design around interface centers, pattern from a seed, and finish outlines and pockets around the load path | 1A Section 2 bearing, gusset and motor plate exercises |

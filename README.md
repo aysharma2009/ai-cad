@@ -9,6 +9,7 @@ This repository is the handoff for Radicubs FRC CAD training. It contains the de
 - [Agent handoff](cad/agent-handoff.md) explains what to read first, how to build from a fresh clone, and how to port the workflow to Claude or another agent.
 - [Training and deliverable inventory](cad/training-inventory.md) maps each exercise to its model, notes, and verification boundaries.
 - [Library index](cad/index.md) points to examples and the practices they support.
+- [Robot reconstruction](cad/examples/robot-reconstruction.md) covers working from partial references, checking mechanism details and comparing results against withheld measurements.
 - [Mechanism design practices](cad/design-practices/README.md) walks through designing FRC mechanisms from a blank page.
 - [Example template](cad/example-template.md) shows how to turn a screenshot, CAD link, or discussion into a reusable entry.
 - [FRCDesign.org Stage 1](cad/examples/frcdesign-stage-1/README.md) and [Stage 2](cad/examples/frcdesign-stage-2/README.md) capture the course exercises and independent roller-transfer brief.
